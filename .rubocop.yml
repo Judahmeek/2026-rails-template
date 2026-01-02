@@ -1,0 +1,44 @@
+plugins:
+  - rubocop-capybara
+  - rubocop-factory_bot
+  - rubocop-performance
+  - rubocop-rails
+  - rubocop-rake
+  - rubocop-rspec
+  - rubocop-rspec_rails
+  - rubocop-thread_safety
+
+AllCops:
+  NewCops: enable
+
+Layout/LineLength:
+  Exclude:
+    - Gemfile
+
+Rails/BulkChangeTable:
+  Enabled: false # Multiple bugs, see https://github.com/rubocop/rubocop-rails/issues?q=is%3Aissue%20state%3Aopen%20bulkchangetable
+
+Style/Documentation:
+  Exclude:
+    - db/migrate/*
+
+Metrics/MethodLength:
+  Exclude:
+    - db/migrate/*
+
+Rails/DangerousColumnNames:
+  Exclude:
+    - db/migrate/20260106000002_create_rodauth.rb
+
+Rails/CreateTableWithTimestamps:
+  Exclude:
+    - db/migrate/20260106000002_create_rodauth.rb
+    - db/migrate/20260110034836_create_account_identities.rb
+
+Rails/TimeZone:
+  Exclude:
+    - app/misc/rodauth_base.rb
+
+Metrics/BlockLength:
+  Exclude:
+    - app/misc/*
