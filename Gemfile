@@ -26,7 +26,7 @@ gem 'rodauth-rails', '~> 2.1' # main Rodauth gem for Rails integration
 gem 'rotp', '~> 6.3' # for generating and verifying TOTP codes
 gem 'rqrcode', '~> 3.2' # for generating QR codes
 gem 'sequel-activerecord_connection', '~> 2.0', require: false # Enables Sequel to use Active Record's database connection
-gem 'tilt', '~> 2.4', require: false # Used by Rodauth for rendering built-in view and email templates
+gem 'tilt', '~> 2.7', require: false # Used by Rodauth for rendering built-in view and email templates
 gem 'webauthn', '~> 3.4' # for WebAuthn/FIDO2 support
 # gem 'pundit', '~> 2.5' # authorization
 # gem 'rolify', '~> 6.0' # roles
