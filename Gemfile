@@ -9,7 +9,7 @@ gem 'image_processing', '~> 1.2' # Use Active Storage variants [https://guides.r
 gem 'jsbundling-rails', '~> 1.3'
 gem 'propshaft', '~> 1.3' # The modern asset pipeline for Rails
 gem 'puma', '~> 7.1'
-gem 'rails', '~> 8.1.1'
+gem 'rails', '~> 8.1.2'
 gem 'solid_cable', '~> 3.0'
 gem 'solid_cache', '~> 1.0'
 gem 'solid_queue', '~> 1.2'
