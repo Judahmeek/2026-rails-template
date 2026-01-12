@@ -617,7 +617,7 @@ GEM
     thruster (0.1.17-arm64-darwin)
     thruster (0.1.17-x86_64-darwin)
     thruster (0.1.17-x86_64-linux)
-    tilt (2.6.1)
+    tilt (2.7.0)
     timeout (0.6.0)
     tpm-key_attestation (0.14.1)
       bindata (~> 2.4)
@@ -753,7 +753,7 @@ DEPENDENCIES
   strong_migrations (~> 2.5)
   table_print
   thruster (~> 0.1.17)
-  tilt (~> 2.4)
+  tilt (~> 2.7)
   turbo-rails (~> 2.0)
   vcr
   warning
