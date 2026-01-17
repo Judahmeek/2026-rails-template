@@ -100,7 +100,7 @@ gem 'strong_migrations', '~> 2.5' # Catch unsafe migrations in development
 gem 'aws-sdk-s3', '~> 1.210', require: false # for Active Storage service
 # gem 'paypal-sdk-rest', '~> 1.7' # paypal api
 gem 'phony', '~> 3.0' # phone number formatting and validation
-gem 'sentry-rails', '~> 6.2'
+gem 'sentry-rails', '~> 6.3'
 # gem 'stripe', '~> 18.1' # stripe api
 # gem 'twilio-ruby', '~> 7.9' # sms notifications
 
