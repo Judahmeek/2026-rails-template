@@ -97,7 +97,7 @@ gem 'strong_migrations', '~> 2.5' # Catch unsafe migrations in development
 # gem 'with_advisory_lock', '~> 7.0' # distributed locks using Postgresql advisory locks
 
 # ==== Third-party packages
-gem 'aws-sdk-s3', '~> 1.210', require: false # for Active Storage service
+gem 'aws-sdk-s3', '~> 1.212', require: false # for Active Storage service
 # gem 'paypal-sdk-rest', '~> 1.7' # paypal api
 gem 'phony', '~> 3.0' # phone number formatting and validation
 gem 'sentry-rails', '~> 6.2'
