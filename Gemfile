@@ -118,7 +118,7 @@ group :development, :test do # rubocop:disable Metrics/BlockLength
   gem 'factory_bot_rails'
   gem 'faker', '~> 3.5' # generate fake data
   gem 'pry', '~> 0.15' # an IRB alternative and runtime developer console
-  gem 'pry-byebug', '~> 3.11.0' # Call 'byebug' anywhere in the code to stop execution and get a debugger console
+  gem 'pry-byebug', '~> 3.12.0' # Call 'byebug' anywhere in the code to stop execution and get a debugger console
   gem 'pry-doc'
   gem 'pry-rails'
   gem 'pry-rescue'
